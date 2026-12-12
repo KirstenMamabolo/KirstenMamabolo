@@ -4,10 +4,10 @@
 
 📍 Johannesburg, South Africa
 
-I recently completed my **BSc in Software Engineering (NQF 7) at Eduvos**, earning distinctions in
-15 modules including Data Structures & Algorithms in Java, Database Systems, Cloud Based Technologies,
-Computer Network & Security, and Web Development & e-Commerce. I enjoy building software that solves
-real problems for South African communities.
+I recently completed my **BSc in Software Engineering (NQF 7) at Eduvos** with a **Pass with Distinction in 19 modules**,
+including Data Structures & Algorithms in Java, Enterprise Programming in Java, Database Systems, Operating Systems,
+Cloud Based Technologies, Computer Network & Security, and Web Development & e-Commerce. I build complete, working
+systems that solve real problems for South African businesses and communities.
 
 ## 🚀 Featured Projects (2026)
 
@@ -54,6 +54,8 @@ A customer-to-customer marketplace platform for informal traders.
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -62,20 +64,22 @@ A customer-to-customer marketplace platform for informal traders.
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 **Also experienced in:** cloud platforms (AWS, Azure, Google Cloud), Kubernetes, networking & security, web server management,
 database design, usability engineering, IT project management, CI/CD and secure coding.
 
 ## 💼 Experience
-- **IT Technician**, Twenty by Ten (Jun 2025 to present)
+- **IT Technician**, Twenty by Ten (Jun 2025 to present): first-line support, workstation and account setup, network and Wi-Fi troubleshooting
 - **Shift & Sales Manager**, Killarney Country Club (Nov 2024 to present)
 - **Sales Representative / Merchandiser**, Kasi Boutique (Feb 2024 to Jun 2024)
 
 ## 🎓 Education
-**BSc Software Engineering (NQF Level 7)**, Eduvos (2024 to 2026), with distinctions across programming, database, cloud and network security modules
+**BSc Software Engineering (NQF Level 7)**, Eduvos (2024 to 2026), Pass with Distinction in 19 modules
 
 ## 📫 Let's Connect
 Open to **junior developer, software engineer, IT support and QA roles**.
 
+[![GitHub](https://img.shields.io/badge/GitHub-KirstenMamabolo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KirstenMamabolo)
 [![Email](https://img.shields.io/badge/Email-kirstenmamabolo02%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kirstenmamabolo02@gmail.com)
