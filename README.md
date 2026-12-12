@@ -1,6 +1,6 @@
 # Hi, I'm Kirsten Mamabolo 👋
 
-**Software Engineering graduate | Junior Developer | IT Technician**
+**Junior Software Engineer | Full-Stack & Mobile Developer | IT Technician**
 
 📍 Johannesburg, South Africa
 
@@ -10,6 +10,17 @@ Computer Network & Security, and Web Development & e-Commerce. I enjoy building 
 real problems for South African communities.
 
 ## 🚀 Featured Projects (2026)
+
+### 🧾 [QuoteFlow](https://github.com/KirstenMamabolo/QuoteFlow): Quotes and Invoices for Small Businesses
+A full-stack quoting and invoicing app I built for my family's construction business in Johannesburg,
+replacing hand-written HTML quotes and calculator totals.
+- Quotes and invoices with line items, live totals and South African VAT, plus one-click conversion from an accepted quote to an invoice
+- Document lifecycle enforced as a state machine (`draft → sent → accepted → invoiced`), with illegal moves rejected by the API
+- Money stored as integer cents, atomic per-year document numbering, and overdue status derived from due dates
+- Shared TypeScript domain core used by both the server and the browser, so the totals on screen always match what is saved
+- 59 unit and API tests, CI on Node 22 and 24, and a Docker image with a health check
+
+**Stack:** TypeScript · React 19 · Express 5 · SQLite (node:sqlite) · Zod · Vitest · Docker · GitHub Actions
 
 ### 🧠 [MyMoodTracker](https://github.com/KirstenMamabolo/MyMoodTracker): Private Mood Tracker with an On-Device AI Companion
 An Android & iPhone app that helps South African university students track their mood and wellbeing.
@@ -33,29 +44,36 @@ A customer-to-customer marketplace platform for informal traders.
 
 ## 🛠️ Tech Stack
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-**Also experienced in:** cloud technologies, networking & security, web server management,
+**Also experienced in:** cloud platforms (AWS, Azure, Google Cloud), Kubernetes, networking & security, web server management,
 database design, usability engineering, IT project management, CI/CD and secure coding.
 
 ## 💼 Experience
 - **IT Technician**, Twenty by Ten (Jun 2025 to present)
 - **Shift & Sales Manager**, Killarney Country Club (Nov 2024 to present)
+- **Sales Representative / Merchandiser**, Kasi Boutique (Feb 2024 to Jun 2024)
 
 ## 🎓 Education
-**BSc Software Engineering**, Eduvos (completed 2026)
+**BSc Software Engineering (NQF Level 7)**, Eduvos (2024 to 2026), with distinctions across programming, database, cloud and network security modules
 
 ## 📫 Let's Connect
 Open to **junior developer, software engineer, IT support and QA roles**.
