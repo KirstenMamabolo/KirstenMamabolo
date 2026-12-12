@@ -2,14 +2,14 @@
 
 **Junior Software Engineer | Full-Stack & Mobile Developer | IT Technician**
 
-📍 Johannesburg, South Africa
+📍 Johannesburg, South Africa · 📄 [Download my CV](https://github.com/KirstenMamabolo/KirstenMamabolo/raw/main/Kirsten_Mamabolo_CV.pdf)
 
 I recently completed my **BSc in Software Engineering (NQF 7) at Eduvos** with a **Pass with Distinction in 19 modules**,
 including Data Structures & Algorithms in Java, Enterprise Programming in Java, Database Systems, Operating Systems,
 Cloud Based Technologies, Computer Network & Security, and Web Development & e-Commerce. I build complete, working
 systems that solve real problems for South African businesses and communities.
 
-## 🚀 Featured Projects (2026)
+## 🚀 Featured Projects
 
 ### 🧾 [QuoteFlow](https://github.com/KirstenMamabolo/QuoteFlow): Quotes and Invoices for Small Businesses
 A full-stack quoting and invoicing app I built for my family's construction business in Johannesburg,
@@ -81,5 +81,6 @@ database design, usability engineering, IT project management, CI/CD and secure 
 ## 📫 Let's Connect
 Open to **junior developer, software engineer, IT support and QA roles**.
 
+[![CV](https://img.shields.io/badge/Download_my_CV-PDF-0F766E?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/KirstenMamabolo/KirstenMamabolo/raw/main/Kirsten_Mamabolo_CV.pdf)
 [![GitHub](https://img.shields.io/badge/GitHub-KirstenMamabolo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KirstenMamabolo)
 [![Email](https://img.shields.io/badge/Email-kirstenmamabolo02%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kirstenmamabolo02@gmail.com)
