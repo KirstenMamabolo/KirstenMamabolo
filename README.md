@@ -82,5 +82,6 @@ database design, usability engineering, IT project management, CI/CD and secure 
 Open to **junior developer, software engineer, IT support and QA roles**.
 
 [![CV](https://img.shields.io/badge/Download_my_CV-PDF-0F766E?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/KirstenMamabolo/KirstenMamabolo/raw/main/Kirsten_Mamabolo_CV.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kirsten_Mamabolo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kirsten-mamabolo-b21386251/)
 [![GitHub](https://img.shields.io/badge/GitHub-KirstenMamabolo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KirstenMamabolo)
 [![Email](https://img.shields.io/badge/Email-kirstenmamabolo02%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kirstenmamabolo02@gmail.com)
