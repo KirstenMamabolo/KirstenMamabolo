@@ -23,11 +23,13 @@ release-ready app (v1.2.0).
 
 **Stack:** Expo / React Native · SQLite · llama.rn · Claude API · Node.js (optional sync server)
 
-### 🛒 C2C Market: Marketplace for South Africa's Informal Economy
+### 🛒 [C2C Market](https://github.com/KirstenMamabolo/C2C-Market): Marketplace for South Africa's Informal Economy
 A customer-to-customer marketplace platform for informal traders.
 - 13-page responsive front end (HTML, CSS, JavaScript) with localStorage persistence
 - PHP & MySQL backend with a full REST API
 - Delivered with a user manual and project presentation
+
+**Stack:** HTML5 · CSS3 · JavaScript · PHP · MySQL
 
 ## 🛠️ Tech Stack
 
@@ -57,4 +59,5 @@ database design, usability engineering, IT project management, CI/CD and secure 
 
 ## 📫 Let's Connect
 Open to **junior developer, software engineer, IT support and QA roles**.
-<!-- LinkedIn / email here -->
+
+[![Email](https://img.shields.io/badge/Email-kirstenmamabolo02%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kirstenmamabolo02@gmail.com)
